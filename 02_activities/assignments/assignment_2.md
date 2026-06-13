@@ -10,26 +10,40 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
+      **Visualization selected:** Our World in Data, “Life expectancy vs. GDP per capita.”
 
+**Visualization link:** [Life expectancy vs. GDP per capita — Our World in Data](https://ourworldindata.org/grapher/life-expectancy-vs-gdp-per-capita)
 
+![Life expectancy vs. GDP per capita](https://ourworldindata.org/grapher/life-expectancy-vs-gdp-per-capita.svg)
 
+I classify this visualization as a good data visualization because it communicates a complex relationship clearly and transparently. First, the visual encoding is appropriate for the question. The chart uses GDP per capita on the x-axis and life expectancy on the y-axis, so viewers can directly examine the relationship between national income and health outcomes. This follows the design principle that position along a common scale is one of the clearest ways to communicate quantitative differences.
 
+Second, the visualization has strong substantive quality. The title, axis labels, units, and data source are clearly provided, so the viewer knows what is being measured and where the data come from. Our World in Data also provides an interactive version of the chart and cites its data sources, including life expectancy and GDP data. This makes the visualization more transparent and trustworthy.
 
+Third, the visualization supports storytelling. The viewer can see the general pattern that countries with higher GDP per capita tend to have higher life expectancy, while also noticing exceptions and variation between countries. The use of color and bubble size adds additional information without overwhelming the main message. The interactive features also help the viewer explore individual countries.
 
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
-
-
-
-
-
+      This visualization could still be improved in two ways. First, the chart could more explicitly explain why GDP per capita is shown on a logarithmic scale, since some viewers may not immediately understand that design choice. Second, the visualization could include a few direct annotations for important outliers or representative countries, so the main story is easier to understand without relying only on hover interactions.
 
       
       ```
+
+    ### Bad Visualization Example
+
+**Visualization selected:** Fox News unemployment-rate chart, discussed by FlowingData.
+
+**Visualization link:** [Fox News still makes awesome charts — FlowingData](https://flowingdata.com/2011/12/12/fox-news-still-makes-awesome-charts/)
+
+I classify this visualization as a bad data visualization because it visually misrepresents the data. The most serious problem is that the chart shows the November unemployment rate of 8.6% as visually higher than the March rate of 8.8%, even though 8.6% is numerically lower. This creates a misleading impression of the trend and violates the basic principle that the visual position of data points should correspond to the values being represented.
+
+Second, the chart has poor substantive quality. A viewer should be able to compare values accurately, but the design makes the unemployment rate decrease look like little or no decrease. This is problematic because data visualizations are not just decorative; they shape how people interpret evidence. A chart that reverses or distorts the relationship between values can persuade viewers toward a false conclusion.
+
+Third, the chart creates unnecessary perceptual confusion. Instead of helping the viewer see the pattern in the data, it forces the viewer to check the printed numbers against the plotted positions. This increases cognitive load and reduces trust. In terms of graphical integrity, the visual effect shown in the graphic should be proportional to the actual change in the data. This chart fails that standard.
+
+This visualization could be improved in several ways. First, the data should be replotted so that the vertical positions correctly match the unemployment rates. Second, the chart should use a clear y-axis with visible tick marks and a consistent scale. Third, the title and caption should neutrally describe the trend instead of encouraging a misleading interpretation. A simple line chart with correctly positioned points, labeled values, and a source note would communicate the same information much more honestly.
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
 300 words for your good example and 500 for your bad example)
 
